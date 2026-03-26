@@ -13,11 +13,16 @@
 
 ## 🌟 Overview
 
-> An AI-powered web application that analyzes resumes and predicts suitable job roles with confidence scores.
+An **AI-powered Resume Screening Web Application** that analyzes resumes and predicts the most suitable job roles along with confidence scores.
 
-This project combines **Machine Learning + Web Development** to help users identify the best career paths based on their resume.
+This project combines **Machine Learning and Web Development** to help users identify the best career paths based on their resume content.
+
+🔗 **Model Training & Implementation Details:**
+For detailed information on model architecture, training process, and performance evaluation, visit:
+👉 https://github.com/TusharFodse/Resume-Screening-NeuralNetwork-Project
 
 ---
+
 
 ## ✨ Features
 
