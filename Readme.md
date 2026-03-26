@@ -53,6 +53,9 @@ Upload Resume → Backend → Text Extraction → ML Model → Prediction → Re
 
 * Python
 * Scikit-learn / NLP
+* Neural Network
+* Data Cleaning
+* ML Models
 
 ---
 
