@@ -84,11 +84,11 @@ After downloading, place both files inside:
 ```
 temp_Proj_res/
 │
-├── client/           # React Frontend
-├── server/           # Backend API
+├── vite-project/           # React Frontend
+├── Backend/           # Backend API
 ├── model/             # (Not included, download separately)
-├── uploads/          # Uploaded Resumes
-├── screenshots/      # Images
+├── Resume          # Uploaded Resumes
+├── Project Image      # Images
 └── README.md
 ```
 
@@ -99,8 +99,9 @@ temp_Proj_res/
 ### 🔽 Clone Repository
 
 ```bash
-git clone https://github.com/Tushar-fodse/temp_Proj_res.git
-cd temp_Proj_res
+git clone https://github.com/TusharFodse/Resume-Screening-NeuralNetwork-Project
+cd Resume-Screening-NeuralNetwork-Project
+ 
 ```
 
 ---
@@ -110,24 +111,19 @@ cd temp_Proj_res
 #### Frontend
 
 ```bash
-cd client
+cd vite-project
 npm install
-npm start
+npm run dev
 ```
 
-#### Backend (Node)
-
-```bash
-cd server
-npm install
-npm start
-```
 
 #### Backend (Python ML)
 
 ```bash
+cd server
+python -m venv venv
 pip install -r requirements.txt
-python app.py
+python main.py
 ```
 
 ---
