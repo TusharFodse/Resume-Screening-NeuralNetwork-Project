@@ -19,7 +19,7 @@ This project combines **Machine Learning and Web Development** to help users ide
 
 🔗 **Model Training & Implementation Details:**
 For detailed information on model architecture, training process, and performance evaluation, visit:
-👉 https://github.com/TusharFodse/Resume-Screening-NeuralNetwork-Project
+👉 https://github.com/TusharFodse/AI-Powered-Resume-Screening-System-using-Neural-Networks
 
 ---
 
